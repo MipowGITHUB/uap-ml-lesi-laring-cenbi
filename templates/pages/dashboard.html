@@ -1,0 +1,30 @@
+<section class="view" id="v-dashboard" tabindex="-1"><div class="wrap">
+<div class="stage" id="stage">
+<div class="top"><h1>Larynx Lens</h1><p class="serif">Pick where you want to start.</p></div>
+<div class="col">
+<button class="choice m" data-go="dashboard" data-at="share"><b>Dashboard</b>Everything at a glance</button>
+<button class="choice l" data-go="about" data-at="why"><b>Why the larynx?</b>Background, on About</button>
+<button class="choice w" data-go="about" data-at="dataset"><b>The dataset</b>CE-NBI, on About</button></div>
+<div class="pic"><svg id="head" viewBox="0 0 600 720" role="img" aria-label="Simplified drawing of a head cut from the side, with a lens over the larynx">
+<defs><path id="hp" d="M150 720C150 610 142 560 108 500C40 420 28 300 60 210C100 80 220 20 330 20C440 20 500 90 505 190C500 240 508 255 520 275L563 342C572 358 560 370 540 371L522 374C524 386 542 392 541 404C540 414 528 416 520 419C537 423 538 440 524 448C516 458 531 470 530 492C528 526 500 540 465 541C430 543 400 552 392 592C386 632 390 672 400 720Z"/></defs>
+<use href="#hp" x="12" y="8" fill="var(--ink)"/><use href="#hp" fill="#B9A6F2" stroke="var(--ink)" stroke-width="5"/>
+<g stroke="#15181E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M508 306C430 280 330 280 290 320C270 345 270 380 270 420L274 718H352V560C352 530 340 500 331 470C325 440 322 410 322 388C335 370 400 366 512 362Z" fill="#FF7A59"/>
+<path d="M340 318C390 306 440 310 478 322M350 340C400 330 440 332 484 342M276 656H350M276 680H350M276 704H350"/>
+<path d="M526 404C470 392 380 392 346 410C345 442 362 482 402 490C442 498 492 480 516 434Z" fill="#15181E"/><path d="M500 442C480 410 400 404 366 428C364 456 382 478 410 480C450 482 486 470 500 442Z" fill="#E8A33D"/>
+<path id="epi" d="M350 530C330 516 318 498 316 480C338 488 352 506 350 530Z" fill="#E8A33D"/>
+<path d="M178 330C160 250 235 235 236 295C236 330 205 335 205 365C200 388 176 376 178 330Z" fill="#F4F1E8"/>
+<path d="M434 196C450 186 474 186 488 196"/><g id="eye"><ellipse cx="462" cy="228" rx="23" ry="16" fill="#F4F1E8"/><circle id="pupil" cx="462" cy="228" r="7" fill="#15181E" stroke="none"/></g>
+<g id="ring"><circle cx="312" cy="580" r="54" fill="#F4F1E8" stroke-width="9"/><path class="fl" d="M312 542L284 606L300 614Z" fill="#1FA39A" stroke-width="3"/><path class="fr" d="M312 542L340 606L324 614Z" fill="#1FA39A" stroke-width="3"/></g></g></svg></div>
+<div class="col">
+<button class="choice w" data-go="dashboard" data-at="hard"><b>Dataset problems</b>On the Dashboard</button>
+<button class="choice t" data-go="about" data-at="classes"><b>Three classes</b>The labels, on About</button>
+<button class="choice c" data-go="demo"><b>Run the models</b>Try images on the Demo</button></div>
+<svg id="wires" aria-hidden="true"></svg></div>
+
+<div class="sec" id="share"><h2>11,144 images, three uneven classes</h2><div class="card share"><div class="t" style="--g:56;flex:56 1 0"><b>Benign (non-dysplasia)</b><span>6,229 images<br>126 patients</span></div><div class="m" style="--g:13;flex:13 1 0"><b>Low-grade dysplasia</b><span>1,428 images<br>24 patients</span></div><div class="c" style="--g:31;flex:31 1 0"><b>Malignant</b><span>3,487 images<br>60 patients</span></div></div></div>
+<div class="sec grid two"><div class="card l lift"><h2>Why the larynx?</h2><p style="margin-bottom:26px;font-size:20px">Laryngeal cancer is easier to treat when it is found early. Narrow Band Imaging (NBI) makes the small blood vessels under the vocal fold surface stand out, and their pattern helps separate benign lesions from malignant ones.</p><button class="btn" style="background:var(--cream)" data-go="about" data-at="why">Read the background</button></div>
+<div class="card rows"><h3 style="font-size:28px;margin-bottom:16px">What each image comes with</h3><p><b>Histopathology</b>The diagnosed tissue type</p><p><b>Benign or malignant</b>The lesion type</p><p><b>Leukoplakia</b>Diagnosed or not</p></div></div>
+<div class="sec" id="hard"><h2>What makes this dataset hard</h2><div class="grid"><div class="card m lift"><span class="num">24</span><h3>patients with low-grade dysplasia</h3><p>The smallest class. Its test split holds only 6 patients.</p></div><div class="card lift"><span class="num">53</span><h3>images per patient on average</h3><p>Images from one patient look alike, so we split by patient, never by image.</p></div><div class="card l lift"><span class="num">3</span><h3>label types, not three classes</h3><p>We map the original labels to three classes ourselves.</p></div></div></div>
+<div class="sec card cta"><h2 style="margin:0">Got an NBI image? Try it on any of the four models.</h2><button class="btn" data-go="demo">Open the demo</button></div>
+</div></section>

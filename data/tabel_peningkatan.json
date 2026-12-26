@@ -1,0 +1,17 @@
+[
+ {
+  "technique": "Class-balanced batches, label smoothing, dropout",
+  "evidence": "Used in every final model. No ablation was run.",
+  "verdict": "Part of the base recipe"
+ },
+ {
+  "technique": "Weighted ensemble of the 3 Keras models",
+  "evidence": "Test macro-F1 0.639 against 0.602 for ResNet50V2 (+0.037). Weights were fitted on only 4 low-grade patients.",
+  "verdict": "Not proven better"
+ },
+ {
+  "technique": "Mean of all 4 models",
+  "evidence": "Test macro-F1 0.650 against 0.629 for YOLOv8s-cls, the best single model (+0.021).",
+  "verdict": "Not proven better"
+ }
+]

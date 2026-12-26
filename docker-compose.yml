@@ -1,0 +1,7 @@
+services:
+  larynx-lens:
+    build: .
+    ports:
+      - "7860:7860"   # use 127.0.0.1:7860:7860 if the tunnel runs on the same host
+    mem_limit: 2500m  # estimate, set it from the measured peak
+    restart: unless-stopped

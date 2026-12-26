@@ -1,0 +1,40 @@
+{
+ "custom_cnn": {
+  "cocok_argmax_%": 100.0,
+  "selisih_prob_maks": 0.0001,
+  "ms_per_citra": 62.0,
+  "dtype_keluaran": "float32",
+  "RAM_MB_sesudah_muat": 6976,
+  "akurasi_300": 0.563
+ },
+ "resnet50v2": {
+  "cocok_argmax_%": 99.7,
+  "selisih_prob_maks": 0.0026,
+  "ms_per_citra": 273.3,
+  "dtype_keluaran": "float32",
+  "RAM_MB_sesudah_muat": 7045,
+  "akurasi_300": 0.677
+ },
+ "efficientnetb0": {
+  "cocok_argmax_%": 100.0,
+  "selisih_prob_maks": 0.009,
+  "ms_per_citra": 114.9,
+  "dtype_keluaran": "float32",
+  "RAM_MB_sesudah_muat": 5923,
+  "akurasi_300": 0.643
+ },
+ "yolo_RGB": {
+  "cocok_argmax_%": 74.7,
+  "selisih_prob_maks": 0.9897,
+  "ms_per_citra": 29.7,
+  "akurasi_300": 0.6,
+  "RAM_MB": 6316
+ },
+ "yolo_BGR": {
+  "cocok_argmax_%": 100.0,
+  "selisih_prob_maks": 0.0,
+  "ms_per_citra": 24.1,
+  "akurasi_300": 0.687,
+  "RAM_MB": 6323
+ }
+}

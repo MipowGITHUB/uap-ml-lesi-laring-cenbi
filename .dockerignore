@@ -1,0 +1,12 @@
+.git
+.venv
+__pycache__
+*.pyc
+*.md
+larynx-lens-web
+drive-download-*
+*.zip
+notebooks
+results
+docs
+scripts

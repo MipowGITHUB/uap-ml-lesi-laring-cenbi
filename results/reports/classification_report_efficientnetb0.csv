@@ -1,0 +1,5 @@
+class,precision,recall,f1,support
+Benign,0.798,0.879,0.836,817
+Low-grade,0.426,0.436,0.431,349
+Malignant,0.535,0.415,0.467,405
+macro avg,0.586,0.576,0.578,1571

@@ -1,0 +1,211 @@
+{
+ "test": {
+  "images": 1571,
+  "patients": 31,
+  "baseline_accuracy": 0.52,
+  "baseline_binary_accuracy": 0.742
+ },
+ "classes": [
+  "Benign",
+  "Low-grade",
+  "Malignant"
+ ],
+ "models": [
+  {
+   "name": "Custom CNN",
+   "accuracy": 0.595,
+   "f1_image": 0.559,
+   "f1_patient": 0.704,
+   "precision": [
+    0.733,
+    0.521,
+    0.432
+   ],
+   "recall": [
+    0.677,
+    0.47,
+    0.536
+   ],
+   "confusion": [
+    [
+     553,
+     75,
+     189
+    ],
+    [
+     89,
+     164,
+     96
+    ],
+    [
+     112,
+     76,
+     217
+    ]
+   ],
+   "binary": {
+    "accuracy": 0.699,
+    "sensitivity": 0.536,
+    "specificity": 0.756,
+    "auc": 0.768
+   }
+  },
+  {
+   "name": "ResNet50V2",
+   "accuracy": 0.67,
+   "f1_image": 0.602,
+   "f1_patient": 0.615,
+   "precision": [
+    0.767,
+    0.439,
+    0.642
+   ],
+   "recall": [
+    0.856,
+    0.43,
+    0.504
+   ],
+   "confusion": [
+    [
+     699,
+     59,
+     59
+    ],
+    [
+     144,
+     150,
+     55
+    ],
+    [
+     68,
+     133,
+     204
+    ]
+   ],
+   "binary": {
+    "accuracy": 0.799,
+    "sensitivity": 0.504,
+    "specificity": 0.902,
+    "auc": 0.852
+   }
+  },
+  {
+   "name": "EfficientNetB0",
+   "accuracy": 0.661,
+   "f1_image": 0.578,
+   "f1_patient": 0.64,
+   "precision": [
+    0.798,
+    0.426,
+    0.535
+   ],
+   "recall": [
+    0.879,
+    0.436,
+    0.415
+   ],
+   "confusion": [
+    [
+     718,
+     39,
+     60
+    ],
+    [
+     111,
+     152,
+     86
+    ],
+    [
+     71,
+     166,
+     168
+    ]
+   ],
+   "binary": {
+    "accuracy": 0.756,
+    "sensitivity": 0.415,
+    "specificity": 0.875,
+    "auc": 0.82
+   }
+  },
+  {
+   "name": "YOLOv8s-cls",
+   "accuracy": 0.694,
+   "f1_image": 0.629,
+   "f1_patient": 0.688,
+   "precision": [
+    0.766,
+    0.626,
+    0.583
+   ],
+   "recall": [
+    0.853,
+    0.364,
+    0.659
+   ],
+   "confusion": [
+    [
+     697,
+     14,
+     106
+    ],
+    [
+     137,
+     127,
+     85
+    ],
+    [
+     76,
+     62,
+     267
+    ]
+   ],
+   "binary": {
+    "accuracy": 0.791,
+    "sensitivity": 0.659,
+    "specificity": 0.836,
+    "auc": 0.832
+   }
+  },
+  {
+   "name": "Mean of 4 models",
+   "accuracy": 0.719,
+   "f1_image": 0.65,
+   "f1_patient": 0.693,
+   "precision": [
+    0.776,
+    0.645,
+    0.629
+   ],
+   "recall": [
+    0.89,
+    0.37,
+    0.674
+   ],
+   "confusion": [
+    [
+     727,
+     13,
+     77
+    ],
+    [
+     136,
+     129,
+     84
+    ],
+    [
+     74,
+     58,
+     273
+    ]
+   ],
+   "binary": {
+    "accuracy": 0.813,
+    "sensitivity": 0.674,
+    "specificity": 0.862,
+    "auc": 0.876
+   }
+  }
+ ],
+ "source": "recomputed from the notebook's probs_*.npy by scripts/build_metrics.py"
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "kombinasi": "Custom CNN",
+  "val macro-F1": 0.4726411394376903,
+  "test akurasi": 0.5945257797581158,
+  "test macro-F1": 0.5588288798260576,
+  "test F1 pasien": 0.7041666666666666,
+  "test recall Jinak": 0.6768665850673194,
+  "test recall Displasia Rendah": 0.4699140401146132,
+  "test recall Ganas": 0.5358024691358024
+ },
+ {
+  "kombinasi": "ResNet50V2",
+  "val macro-F1": 0.49938570048743247,
+  "test akurasi": 0.6702737110120942,
+  "test macro-F1": 0.60249884378106,
+  "test F1 pasien": 0.6152597402597403,
+  "test recall Jinak": 0.8555691554467564,
+  "test recall Displasia Rendah": 0.4297994269340974,
+  "test recall Ganas": 0.5037037037037037
+ },
+ {
+  "kombinasi": "EfficientNetB0",
+  "val macro-F1": 0.503224665878714,
+  "test akurasi": 0.6607256524506684,
+  "test macro-F1": 0.5780843582992161,
+  "test F1 pasien": 0.6397306397306397,
+  "test recall Jinak": 0.8788249694002448,
+  "test recall Displasia Rendah": 0.4355300859598854,
+  "test recall Ganas": 0.4148148148148148
+ },
+ {
+  "kombinasi": "rata-rata 3 model",
+  "val macro-F1": 0.5639367969519226,
+  "test akurasi": 0.6804583068109484,
+  "test macro-F1": 0.6165588846732939,
+  "test F1 pasien": 0.6864364364364365,
+  "test recall Jinak": 0.8457772337821298,
+  "test recall Displasia Rendah": 0.42120343839541546,
+  "test recall Ganas": 0.5703703703703704
+ },
+ {
+  "kombinasi": "ResNet + EfficientNet (tanpa CNN)",
+  "val macro-F1": 0.5120928002292054,
+  "test akurasi": 0.6721833227243794,
+  "test macro-F1": 0.5928155704859491,
+  "test F1 pasien": 0.6397306397306397,
+  "test recall Jinak": 0.8861689106487148,
+  "test recall Displasia Rendah": 0.4183381088825215,
+  "test recall Ganas": 0.45925925925925926
+ },
+ {
+  "kombinasi": "bobot dari val (0.5, 0.2, 0.3)",
+  "val macro-F1": 0.5873008180202335,
+  "test akurasi": 0.6950986632718014,
+  "test macro-F1": 0.6386431660497879,
+  "test F1 pasien": 0.6722310545839959,
+  "test recall Jinak": 0.8408812729498164,
+  "test recall Displasia Rendah": 0.44126074498567336,
+  "test recall Ganas": 0.6197530864197531
+ }
+]

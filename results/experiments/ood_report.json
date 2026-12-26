@@ -1,0 +1,34 @@
+{
+ "fitur": "GAP EfficientNetB0 (deploy)",
+ "persentil": 99,
+ "ambang": 12515.513608710293,
+ "tabel": [
+  {
+   "persentil val": 95,
+   "ambang": 4667.7,
+   "val ditolak %": 5.045045045045045,
+   "test ditolak %": 17.759388924252068,
+   "foto umum (Imagenette) ditolak %": 100.0,
+   "derau acak ditolak %": 100.0,
+   "warna polos ditolak %": 36.0
+  },
+  {
+   "persentil val": 99,
+   "ambang": 5755.3,
+   "val ditolak %": 1.0210210210210209,
+   "test ditolak %": 10.439210693825588,
+   "foto umum (Imagenette) ditolak %": 100.0,
+   "derau acak ditolak %": 100.0,
+   "warna polos ditolak %": 25.0
+  },
+  {
+   "persentil val": 99.5,
+   "ambang": 6185.0,
+   "val ditolak %": 0.5405405405405406,
+   "test ditolak %": 8.147676639083386,
+   "foto umum (Imagenette) ditolak %": 100.0,
+   "derau acak ditolak %": 100.0,
+   "warna polos ditolak %": 18.0
+  }
+ ]
+}

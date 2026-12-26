@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# local working folder: raw Drive export, notes and specs
+larynx-lens-web/
+drive-download-*
+*.zip

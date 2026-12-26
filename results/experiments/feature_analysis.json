@@ -1,0 +1,176 @@
+{
+ "fisher": [
+  {
+   "pasangan": "Jinak vs Displasia Rendah",
+   "fitur": "ImageNet",
+   "top-20 train": 0.46799999475479126,
+   "neuron yang sama di val": 0.3160000145435333,
+   "top-20 val (terbaik val)": 0.6169999837875366
+  },
+  {
+   "pasangan": "Jinak vs Displasia Rendah",
+   "fitur": "A",
+   "top-20 train": 3.2290000915527344,
+   "neuron yang sama di val": 0.5529999732971191,
+   "top-20 val (terbaik val)": 0.9980000257492065
+  },
+  {
+   "pasangan": "Displasia Rendah vs Ganas",
+   "fitur": "ImageNet",
+   "top-20 train": 0.20399999618530273,
+   "neuron yang sama di val": 0.04600000008940697,
+   "top-20 val (terbaik val)": 0.5490000247955322
+  },
+  {
+   "pasangan": "Displasia Rendah vs Ganas",
+   "fitur": "A",
+   "top-20 train": 2.305999994277954,
+   "neuron yang sama di val": 0.032999999821186066,
+   "top-20 val (terbaik val)": 0.6320000290870667
+  },
+  {
+   "pasangan": "Jinak vs Ganas",
+   "fitur": "ImageNet",
+   "top-20 train": 0.7450000047683716,
+   "neuron yang sama di val": 0.30300000309944153,
+   "top-20 val (terbaik val)": 0.49900001287460327
+  },
+  {
+   "pasangan": "Jinak vs Ganas",
+   "fitur": "A",
+   "top-20 train": 2.8259999752044678,
+   "neuron yang sama di val": 0.3059999942779541,
+   "top-20 val (terbaik val)": 0.5680000185966492
+  }
+ ],
+ "seleksi_neuron": [
+  {
+   "fitur": "ImageNet",
+   "k neuron": 8,
+   "val macro-F1": 0.486,
+   "recall Jinak": 0.79,
+   "recall Displasia Rendah": 0.192,
+   "recall Ganas": 0.466
+  },
+  {
+   "fitur": "ImageNet",
+   "k neuron": 16,
+   "val macro-F1": 0.49,
+   "recall Jinak": 0.807,
+   "recall Displasia Rendah": 0.145,
+   "recall Ganas": 0.514
+  },
+  {
+   "fitur": "ImageNet",
+   "k neuron": 32,
+   "val macro-F1": 0.501,
+   "recall Jinak": 0.835,
+   "recall Displasia Rendah": 0.196,
+   "recall Ganas": 0.46
+  },
+  {
+   "fitur": "ImageNet",
+   "k neuron": 64,
+   "val macro-F1": 0.51,
+   "recall Jinak": 0.795,
+   "recall Displasia Rendah": 0.182,
+   "recall Ganas": 0.549
+  },
+  {
+   "fitur": "ImageNet",
+   "k neuron": 128,
+   "val macro-F1": 0.515,
+   "recall Jinak": 0.779,
+   "recall Displasia Rendah": 0.215,
+   "recall Ganas": 0.545
+  },
+  {
+   "fitur": "ImageNet",
+   "k neuron": 256,
+   "val macro-F1": 0.557,
+   "recall Jinak": 0.818,
+   "recall Displasia Rendah": 0.346,
+   "recall Ganas": 0.482
+  },
+  {
+   "fitur": "ImageNet",
+   "k neuron": 512,
+   "val macro-F1": 0.461,
+   "recall Jinak": 0.848,
+   "recall Displasia Rendah": 0.154,
+   "recall Ganas": 0.379
+  },
+  {
+   "fitur": "ImageNet",
+   "k neuron": 1280,
+   "val macro-F1": 0.475,
+   "recall Jinak": 0.876,
+   "recall Displasia Rendah": 0.145,
+   "recall Ganas": 0.403
+  },
+  {
+   "fitur": "A",
+   "k neuron": 8,
+   "val macro-F1": 0.531,
+   "recall Jinak": 0.91,
+   "recall Displasia Rendah": 0.164,
+   "recall Ganas": 0.503
+  },
+  {
+   "fitur": "A",
+   "k neuron": 16,
+   "val macro-F1": 0.513,
+   "recall Jinak": 0.91,
+   "recall Displasia Rendah": 0.145,
+   "recall Ganas": 0.479
+  },
+  {
+   "fitur": "A",
+   "k neuron": 32,
+   "val macro-F1": 0.514,
+   "recall Jinak": 0.9,
+   "recall Displasia Rendah": 0.136,
+   "recall Ganas": 0.497
+  },
+  {
+   "fitur": "A",
+   "k neuron": 64,
+   "val macro-F1": 0.5,
+   "recall Jinak": 0.907,
+   "recall Displasia Rendah": 0.103,
+   "recall Ganas": 0.494
+  },
+  {
+   "fitur": "A",
+   "k neuron": 128,
+   "val macro-F1": 0.498,
+   "recall Jinak": 0.904,
+   "recall Displasia Rendah": 0.089,
+   "recall Ganas": 0.512
+  },
+  {
+   "fitur": "A",
+   "k neuron": 256,
+   "val macro-F1": 0.493,
+   "recall Jinak": 0.911,
+   "recall Displasia Rendah": 0.07,
+   "recall Ganas": 0.518
+  },
+  {
+   "fitur": "A",
+   "k neuron": 512,
+   "val macro-F1": 0.505,
+   "recall Jinak": 0.91,
+   "recall Displasia Rendah": 0.107,
+   "recall Ganas": 0.499
+  },
+  {
+   "fitur": "A",
+   "k neuron": 1280,
+   "val macro-F1": 0.503,
+   "recall Jinak": 0.898,
+   "recall Displasia Rendah": 0.103,
+   "recall Ganas": 0.514
+  }
+ ]
+}

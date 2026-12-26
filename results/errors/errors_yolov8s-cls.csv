@@ -1,0 +1,481 @@
+file,stem,top,histo,label,patient_id,orig_res,asli,prediksi,confidence,p_Jinak,p_Displasia Rendah,p_Ganas
+P068 (8).jpg,P068 (8),Malignant,Carcinoma_in_situ,2,Patient068,1280x1008,Ganas,Jinak,0.5387764,0.5387764,0.0011884541,0.46003515
+P068 (3).jpg,P068 (3),Malignant,Carcinoma_in_situ,2,Patient068,1280x1008,Ganas,Jinak,0.6959326,0.6959326,2.5172145e-05,0.30404225
+P068 (18).jpg,P068 (18),Malignant,Carcinoma_in_situ,2,Patient068,1280x1008,Ganas,Jinak,0.55468464,0.55468464,0.008321447,0.4369939
+P068 (19).jpg,P068 (19),Malignant,Carcinoma_in_situ,2,Patient068,1280x1008,Ganas,Jinak,0.817266,0.817266,0.00039462175,0.18233937
+P068 (22).jpg,P068 (22),Malignant,Carcinoma_in_situ,2,Patient068,1280x1008,Ganas,Jinak,0.96204567,0.96204567,4.9115088e-06,0.037949465
+P068 (4).jpg,P068 (4),Malignant,Carcinoma_in_situ,2,Patient068,1280x1008,Ganas,Jinak,0.63471574,0.63471574,0.00017952088,0.36510476
+P013 (20).jpg,P013 (20),Malignant,Carcinoma_in_situ,2,Patient013,1280x1008,Ganas,Jinak,0.51728696,0.51728696,0.0003308837,0.48238215
+P013 (23).jpg,P013 (23),Malignant,Carcinoma_in_situ,2,Patient013,1280x1008,Ganas,Jinak,0.65692306,0.65692306,0.00011705123,0.34295985
+P013 (28).jpg,P013 (28),Malignant,Carcinoma_in_situ,2,Patient013,1280x1008,Ganas,Jinak,0.6130385,0.6130385,0.012978355,0.37398323
+P013 (25).jpg,P013 (25),Malignant,Carcinoma_in_situ,2,Patient013,1280x1008,Ganas,Jinak,0.5795574,0.5795574,0.003860235,0.4165823
+P013 (19).jpg,P013 (19),Malignant,Carcinoma_in_situ,2,Patient013,1280x1008,Ganas,Jinak,0.51773876,0.51773876,0.0023534687,0.47990778
+P160 (21).jpg,P160 (21),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.49806517,0.009799411,0.49806517,0.4921354
+P160 (72).jpg,P160 (72),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9952997,0.0023523066,0.9952997,0.0023480102
+P160 (19).jpg,P160 (19),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.89604187,0.012342556,0.89604187,0.091615535
+P160 (38).jpg,P160 (38),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9535137,0.0029284924,0.9535137,0.04355786
+P160 (56).jpg,P160 (56),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.7549123,0.07901718,0.7549123,0.16607055
+P160 (34).jpg,P160 (34),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.49524012,0.49524012,0.31528503,0.18947482
+P160 (28).jpg,P160 (28),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.7829379,0.7829379,1.6172041e-06,0.21706052
+P160 (54).jpg,P160 (54),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.5094678,0.035295535,0.5094678,0.45523664
+P160 (10).jpg,P160 (10),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.63041943,0.3512381,0.63041943,0.018342428
+P160 (45).jpg,P160 (45),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9989053,0.000535095,0.9989053,0.00055965065
+P160 (58).jpg,P160 (58),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9821776,0.00865816,0.9821776,0.009164205
+P160 (8).jpg,P160 (8),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.844962,0.844962,0.043029077,0.11200891
+P160 (77).jpg,P160 (77),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.99464405,0.0011503578,0.99464405,0.0042055594
+P160 (30).jpg,P160 (30),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.994616,0.994616,2.3526261e-05,0.005360513
+P160 (42).jpg,P160 (42),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9967585,0.0030450872,0.9967585,0.00019638542
+P160 (12).jpg,P160 (12),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.35677838,0.35677838,0.35471752,0.28850406
+P160 (46).jpg,P160 (46),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9985697,0.00053207116,0.9985697,0.00089816947
+P160 (75).jpg,P160 (75),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9950427,0.0027587207,0.9950427,0.002198538
+P160 (1).jpg,P160 (1),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.9178849,0.9178849,0.036969353,0.04514573
+P160 (47).jpg,P160 (47),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9990711,0.0003000575,0.9990711,0.00062884646
+P160 (73).jpg,P160 (73),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.99893194,0.0005867841,0.99893194,0.0004813155
+P160 (48).jpg,P160 (48),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9990219,0.0005147143,0.9990219,0.00046343313
+P160 (68).jpg,P160 (68),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9780985,0.020434825,0.9780985,0.0014667253
+P160 (40).jpg,P160 (40),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.99770576,0.0016271494,0.99770576,0.0006670762
+P160 (11).jpg,P160 (11),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.9118178,0.9118178,0.08595817,0.0022240286
+P160 (71).jpg,P160 (71),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9963791,0.00038990696,0.9963791,0.003231051
+P160 (69).jpg,P160 (69),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9816441,0.012560143,0.9816441,0.00579575
+P160 (25).jpg,P160 (25),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.6212394,0.6212394,2.2909248e-06,0.3787583
+P160 (33).jpg,P160 (33),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.84045213,0.84045213,0.042080946,0.117466934
+P160 (57).jpg,P160 (57),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.7250285,0.1917266,0.7250285,0.08324491
+P160 (32).jpg,P160 (32),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.95216805,0.95216805,0.0040369947,0.04379501
+P160 (43).jpg,P160 (43),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9919335,0.0032789402,0.9919335,0.004787573
+P160 (36).jpg,P160 (36),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.99958366,0.00039286257,0.99958366,2.3442235e-05
+P160 (29).jpg,P160 (29),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.99090904,0.99090904,4.6268696e-07,0.009090425
+P160 (70).jpg,P160 (70),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9901354,0.00957615,0.9901354,0.00028846925
+P160 (9).jpg,P160 (9),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.5164258,0.5164258,0.4668606,0.016713629
+P160 (66).jpg,P160 (66),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.99867815,0.00037738195,0.99867815,0.0009444691
+P160 (7).jpg,P160 (7),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.80205774,0.80205774,0.18618551,0.011756694
+P160 (3).jpg,P160 (3),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.99313074,0.99313074,0.0049517266,0.0019175865
+P160 (31).jpg,P160 (31),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.7721944,0.7721944,0.0012392694,0.2265663
+P160 (74).jpg,P160 (74),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9988638,0.0003870962,0.9988638,0.00074913993
+P160 (39).jpg,P160 (39),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9900676,0.0016048091,0.9900676,0.008327665
+P160 (65).jpg,P160 (65),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.98482347,0.009603398,0.98482347,0.0055731954
+P160 (51).jpg,P160 (51),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.945145,0.012264397,0.945145,0.0425906
+P160 (67).jpg,P160 (67),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9995209,0.0004255921,0.9995209,5.348488e-05
+P160 (61).jpg,P160 (61),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9906881,0.0011953935,0.9906881,0.008116501
+P160 (2).jpg,P160 (2),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.83938926,0.83938926,0.06661914,0.09399154
+P160 (49).jpg,P160 (49),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.99885845,0.000212731,0.99885845,0.00092883495
+P160 (60).jpg,P160 (60),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9743153,0.00077690993,0.9743153,0.02490787
+P160 (37).jpg,P160 (37),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9980868,0.00083562516,0.9980868,0.0010776139
+P160 (6).jpg,P160 (6),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.50697,0.50697,0.3804026,0.11262739
+P160 (5).jpg,P160 (5),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.9853843,0.9853843,0.005995488,0.00862019
+P160 (27).jpg,P160 (27),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.58322924,0.58322924,5.519081e-07,0.4167702
+P160 (4).jpg,P160 (4),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.89101785,0.89101785,0.104771785,0.0042103217
+P160 (53).jpg,P160 (53),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.8836581,0.004933584,0.8836581,0.11140826
+P160 (62).jpg,P160 (62),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9710901,0.0068239216,0.9710901,0.022085987
+P160 (44).jpg,P160 (44),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.99977523,4.8811748e-05,0.99977523,0.00017595832
+P160 (41).jpg,P160 (41),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9983469,0.00051824265,0.9983469,0.0011348784
+P160 (35).jpg,P160 (35),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9992551,0.0005382997,0.9992551,0.00020650755
+P160 (64).jpg,P160 (64),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.8602677,0.05786036,0.8602677,0.08187193
+P160 (26).jpg,P160 (26),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Jinak,0.80010605,0.80010605,1.129829e-06,0.19989283
+P160 (59).jpg,P160 (59),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.99576914,0.0022794586,0.99576914,0.0019514655
+P160 (63).jpg,P160 (63),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9748145,0.014334892,0.9748145,0.010850657
+P160 (76).jpg,P160 (76),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9995908,0.00028118424,0.9995908,0.0001279966
+P160 (52).jpg,P160 (52),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.919793,0.07520879,0.919793,0.0049982173
+P160 (50).jpg,P160 (50),Malignant,High_grade_dysplasia,2,Patient160,868x540,Ganas,Displasia Rendah,0.9993678,6.4656335e-05,0.9993678,0.00056753453
+P069 (24).jpg,P069 (24),Malignant,SCC,2,Patient069,1280x1008,Ganas,Displasia Rendah,0.4554387,0.1079072,0.4554387,0.4366541
+P069 (4).jpg,P069 (4),Malignant,SCC,2,Patient069,1280x1008,Ganas,Displasia Rendah,0.8363704,0.091970764,0.8363704,0.07165876
+P101 (13).jpg,P101 (13),Malignant,SCC,2,Patient101,1280x1008,Ganas,Jinak,0.9512797,0.9512797,1.6785694e-06,0.048718616
+P101 (17).jpg,P101 (17),Malignant,SCC,2,Patient101,1280x1008,Ganas,Jinak,0.9937004,0.9937004,8.205603e-05,0.006217561
+P101 (16).jpg,P101 (16),Malignant,SCC,2,Patient101,1280x1008,Ganas,Jinak,0.88979745,0.88979745,9.052592e-06,0.11019356
+P101 (10).jpg,P101 (10),Malignant,SCC,2,Patient101,1280x1008,Ganas,Displasia Rendah,0.69203156,0.21086465,0.69203156,0.09710379
+P101 (4).jpg,P101 (4),Malignant,SCC,2,Patient101,1280x1008,Ganas,Jinak,0.39020202,0.39020202,0.37277386,0.23702414
+P101 (18).jpg,P101 (18),Malignant,SCC,2,Patient101,1280x1008,Ganas,Jinak,0.9839526,0.9839526,1.6002494e-05,0.016031526
+P101 (14).jpg,P101 (14),Malignant,SCC,2,Patient101,1280x1008,Ganas,Jinak,0.930157,0.930157,2.1521237e-05,0.06982146
+P101 (12).jpg,P101 (12),Malignant,SCC,2,Patient101,1280x1008,Ganas,Jinak,0.89428633,0.89428633,3.7168904e-06,0.10570993
+P101 (5).jpg,P101 (5),Malignant,SCC,2,Patient101,1280x1008,Ganas,Displasia Rendah,0.6359821,0.19996813,0.6359821,0.16404973
+P101 (9).jpg,P101 (9),Malignant,SCC,2,Patient101,1280x1008,Ganas,Displasia Rendah,0.6023358,0.03362623,0.6023358,0.36403793
+P101 (11).jpg,P101 (11),Malignant,SCC,2,Patient101,1280x1008,Ganas,Displasia Rendah,0.46768883,0.25991538,0.46768883,0.27239576
+P101 (3).jpg,P101 (3),Malignant,SCC,2,Patient101,1280x1008,Ganas,Jinak,0.583959,0.583959,0.1936949,0.22234614
+P101 (6).jpg,P101 (6),Malignant,SCC,2,Patient101,1280x1008,Ganas,Displasia Rendah,0.6646883,0.114377424,0.6646883,0.22093426
+P101 (15).jpg,P101 (15),Malignant,SCC,2,Patient101,1280x1008,Ganas,Jinak,0.94313866,0.94313866,0.00029293753,0.05656851
+P185 (6).jpg,P185 (6),Malignant,SCC,2,Patient185,1736x1080,Ganas,Displasia Rendah,0.61235005,1.5738113e-06,0.61235005,0.3876484
+P185 (5).jpg,P185 (5),Malignant,SCC,2,Patient185,1736x1080,Ganas,Displasia Rendah,0.9959537,1.2652332e-08,0.9959537,0.0040463284
+P185 (48).jpg,P185 (48),Malignant,SCC,2,Patient185,1736x1080,Ganas,Displasia Rendah,0.55904216,1.2683033e-05,0.55904216,0.44094515
+P185 (1).jpg,P185 (1),Malignant,SCC,2,Patient185,1736x1080,Ganas,Displasia Rendah,0.9221249,2.4704806e-07,0.9221249,0.07787489
+P185 (8).jpg,P185 (8),Malignant,SCC,2,Patient185,1736x1080,Ganas,Displasia Rendah,0.972253,1.1821218e-07,0.972253,0.027746793
+P185 (9).jpg,P185 (9),Malignant,SCC,2,Patient185,1736x1080,Ganas,Displasia Rendah,0.9117533,1.5625116e-07,0.9117533,0.088246524
+P185 (81).jpg,P185 (81),Malignant,SCC,2,Patient185,1736x1080,Ganas,Displasia Rendah,0.99354726,7.717971e-09,0.99354726,0.0064527043
+P185 (82).jpg,P185 (82),Malignant,SCC,2,Patient185,1736x1080,Ganas,Displasia Rendah,0.98044133,2.2191331e-07,0.98044133,0.019558446
+P185 (83).jpg,P185 (83),Malignant,SCC,2,Patient185,1736x1080,Ganas,Displasia Rendah,0.9989825,2.1174176e-07,0.9989825,0.0010173066
+P185 (7).jpg,P185 (7),Malignant,SCC,2,Patient185,1736x1080,Ganas,Displasia Rendah,0.99531364,5.2441155e-08,0.99531364,0.0046862704
+P202 (11).jpg,P202 (11),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.64403015,0.64403015,0.03275752,0.32321227
+P202 (42).jpg,P202 (42),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.63728374,0.63728374,0.06520965,0.29750657
+P202 (3).jpg,P202 (3),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.98608464,0.98608464,0.0011785667,0.012736822
+P202 (52).jpg,P202 (52),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.73192495,0.73192495,0.064953946,0.20312107
+P202 (20).jpg,P202 (20),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.8161486,0.8161486,0.06513673,0.11871466
+P202 (5).jpg,P202 (5),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.93835306,0.93835306,0.0020820217,0.05956485
+P202 (4).jpg,P202 (4),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.95137453,0.95137453,0.0036207465,0.045004766
+P202 (33).jpg,P202 (33),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.8093631,0.8093631,0.0011819887,0.18945485
+P202 (7).jpg,P202 (7),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.8867336,0.8867336,0.0031525476,0.11011387
+P202 (58).jpg,P202 (58),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.7658826,0.7658826,0.015926907,0.21819054
+P202 (6).jpg,P202 (6),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.9283677,0.9283677,0.000576301,0.071056
+P202 (35).jpg,P202 (35),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.48480147,0.48480147,0.03654674,0.4786518
+P202 (26).jpg,P202 (26),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.53062034,0.53062034,0.0030624447,0.4663172
+P202 (1).jpg,P202 (1),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.9711486,0.9711486,3.617083e-05,0.028815242
+P202 (36).jpg,P202 (36),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.57577705,0.57577705,0.19542217,0.22880071
+P202 (34).jpg,P202 (34),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.6374029,0.6374029,0.004436109,0.35816106
+P202 (44).jpg,P202 (44),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.8487303,0.8487303,0.06007827,0.09119141
+P202 (57).jpg,P202 (57),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.48836702,0.48836702,0.036399912,0.4752331
+P202 (23).jpg,P202 (23),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.64602166,0.64602166,0.05617582,0.29780254
+P202 (2).jpg,P202 (2),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.9863898,0.9863898,4.9375274e-05,0.013560803
+P202 (55).jpg,P202 (55),Malignant,SCC,2,Patient202,1842x1080,Ganas,Jinak,0.5087985,0.5087985,0.009969388,0.48123217
+P067 (27).jpg,P067 (27),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.9762681,0.9762681,4.4881075e-05,0.023686975
+P067 (28).jpg,P067 (28),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.9360956,0.9360956,0.0005518883,0.06335249
+P067 (9).jpg,P067 (9),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.973527,0.973527,8.9501635e-05,0.026383523
+P067 (30).jpg,P067 (30),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.8816438,0.8816438,0.0003343672,0.118021876
+P067 (22).jpg,P067 (22),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.9491003,0.9491003,7.7163695e-06,0.05089204
+P067 (29).jpg,P067 (29),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.62441903,0.62441903,0.0006152905,0.3749657
+P067 (6).jpg,P067 (6),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.780668,0.780668,1.5230265e-05,0.21931675
+P067 (12).jpg,P067 (12),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.9716296,0.9716296,5.9727838e-05,0.028310576
+P067 (10).jpg,P067 (10),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.81140983,0.81140983,0.0017211513,0.18686904
+P067 (8).jpg,P067 (8),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.7623563,0.7623563,0.004480721,0.23316294
+P067 (19).jpg,P067 (19),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.7544784,0.7544784,0.00018439603,0.24533716
+P067 (13).jpg,P067 (13),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.9860816,0.9860816,0.00013345486,0.013784951
+P067 (11).jpg,P067 (11),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.9934947,0.9934947,1.4249349e-06,0.0065039066
+P067 (4).jpg,P067 (4),Malignant,SCC,2,Patient067,1280x1008,Ganas,Jinak,0.8157472,0.8157472,9.923882e-06,0.1842429
+P033 (4).jpg,P033 (4),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.6406762,0.35932356,2.5279698e-07,0.6406762
+P033 (33).jpg,P033 (33),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.6208425,0.37915537,2.0383739e-06,0.6208425
+P033 (3).jpg,P033 (3),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.7466855,0.2533144,1.2391003e-07,0.7466855
+P033 (27).jpg,P033 (27),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.5048402,0.49515456,5.2772266e-06,0.5048402
+P033 (10).jpg,P033 (10),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.67035335,0.3296451,1.4815033e-06,0.67035335
+P033 (40).jpg,P033 (40),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.54998034,0.4500191,5.6070513e-07,0.54998034
+P033 (23).jpg,P033 (23),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.9063309,0.087273896,0.006395141,0.9063309
+P033 (29).jpg,P033 (29),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.9499642,0.05002588,9.8368555e-06,0.9499642
+P033 (21).jpg,P033 (21),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.8782081,0.12168716,0.00010467459,0.8782081
+P033 (5).jpg,P033 (5),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.6339313,0.36606628,2.4486264e-06,0.6339313
+P033 (17).jpg,P033 (17),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.6988911,0.2983778,0.0027311267,0.6988911
+P033 (34).jpg,P033 (34),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.6197567,0.38023445,8.855952e-06,0.6197567
+P033 (19).jpg,P033 (19),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.93842655,0.06076734,0.0008061274,0.93842655
+P033 (47).jpg,P033 (47),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.9274785,0.07252115,2.9512003e-07,0.9274785
+P033 (8).jpg,P033 (8),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.64057964,0.3594132,7.1502204e-06,0.64057964
+P033 (2).jpg,P033 (2),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.60907125,0.39092377,4.9394907e-06,0.60907125
+P033 (6).jpg,P033 (6),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.82102877,0.17897055,7.1898046e-07,0.82102877
+P033 (31).jpg,P033 (31),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.91075885,0.08923268,8.435999e-06,0.91075885
+P033 (18).jpg,P033 (18),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.5311696,0.46794072,0.00088972575,0.5311696
+P033 (1).jpg,P033 (1),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.7232132,0.27678633,4.2232747e-07,0.7232132
+P033 (7).jpg,P033 (7),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.88396996,0.116027676,2.2792349e-06,0.88396996
+P033 (42).jpg,P033 (42),Benign,Papillomatosis,0,Patient033,1280x1008,Jinak,Ganas,0.87067926,0.12931934,1.4068145e-06,0.87067926
+P173 (15).jpg,P173 (15),Benign,Polyp,0,Patient173,868x540,Jinak,Displasia Rendah,0.6286986,0.36857262,0.6286986,0.0027288136
+P173 (16).jpg,P173 (16),Benign,Polyp,0,Patient173,868x540,Jinak,Displasia Rendah,0.56092805,0.43795604,0.56092805,0.0011158779
+P173 (7).jpg,P173 (7),Benign,Polyp,0,Patient173,868x540,Jinak,Displasia Rendah,0.968511,0.0314798,0.968511,9.154155e-06
+P173 (9).jpg,P173 (9),Benign,Polyp,0,Patient173,868x540,Jinak,Displasia Rendah,0.96972513,0.028065814,0.96972513,0.002209114
+P145 (15).jpg,P145 (15),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.637833,0.36216328,3.7004233e-06,0.637833
+P145 (70).jpg,P145 (70),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.60408294,0.39586222,5.479729e-05,0.60408294
+P145 (16).jpg,P145 (16),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.6244527,0.37540868,0.00013859756,0.6244527
+P145 (17).jpg,P145 (17),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.8916851,0.10831077,4.172145e-06,0.8916851
+P145 (69).jpg,P145 (69),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.95131737,0.048614305,6.841086e-05,0.95131737
+P145 (62).jpg,P145 (62),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.995218,0.004609741,0.0001722964,0.995218
+P145 (12).jpg,P145 (12),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.53945875,0.46054077,4.4917604e-07,0.53945875
+P145 (63).jpg,P145 (63),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.5757801,0.424209,1.094678e-05,0.5757801
+P145 (11).jpg,P145 (11),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.6104606,0.38953927,1.51859e-07,0.6104606
+P145 (60).jpg,P145 (60),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.7359457,0.26404044,1.38344185e-05,0.7359457
+P145 (67).jpg,P145 (67),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.9800646,0.019917931,1.7510896e-05,0.9800646
+P145 (10).jpg,P145 (10),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.6163943,0.38360557,1.11265805e-07,0.6163943
+P145 (68).jpg,P145 (68),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.834359,0.16541208,0.00022886902,0.834359
+P145 (18).jpg,P145 (18),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.8302565,0.1696962,4.7334248e-05,0.8302565
+P145 (55).jpg,P145 (55),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.5028951,0.49704972,5.51439e-05,0.5028951
+P145 (71).jpg,P145 (71),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.88243777,0.1175521,1.0065435e-05,0.88243777
+P145 (61).jpg,P145 (61),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.99311876,0.006714086,0.00016712058,0.99311876
+P145 (72).jpg,P145 (72),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.80915064,0.19079772,5.1593626e-05,0.80915064
+P145 (1).jpg,P145 (1),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.76755965,0.23243864,1.7185395e-06,0.76755965
+P145 (65).jpg,P145 (65),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.97486985,0.025103154,2.6957516e-05,0.97486985
+P145 (64).jpg,P145 (64),Benign,Polyp,0,Patient145,1280x1008,Jinak,Ganas,0.9912771,0.0086530335,6.984149e-05,0.9912771
+P113 (3).jpg,P113 (3),Benign,Polyp,0,Patient113,720x544,Jinak,Ganas,0.6584792,0.32842526,0.013095562,0.6584792
+P113 (7).jpg,P113 (7),Benign,Polyp,0,Patient113,720x544,Jinak,Ganas,0.8079957,0.19126889,0.00073538075,0.8079957
+P120 (7).jpg,P120 (7),Benign,Cyst,0,Patient120,720x544,Jinak,Displasia Rendah,0.8642308,0.13045658,0.8642308,0.0053126574
+P120 (36).jpg,P120 (36),Benign,Cyst,0,Patient120,720x544,Jinak,Ganas,0.96945524,0.030159585,0.0003851858,0.96945524
+P178 (9).jpg,P178 (9),Benign,Low_grade_dysplasia,1,Patient178,868x540,Displasia Rendah,Ganas,0.39303958,0.28013015,0.32683027,0.39303958
+P178 (4).jpg,P178 (4),Benign,Low_grade_dysplasia,1,Patient178,868x540,Displasia Rendah,Ganas,0.67054504,0.0030290948,0.3264259,0.67054504
+P178 (8).jpg,P178 (8),Benign,Low_grade_dysplasia,1,Patient178,868x540,Displasia Rendah,Ganas,0.45227423,0.36453563,0.18319012,0.45227423
+P178 (5).jpg,P178 (5),Benign,Low_grade_dysplasia,1,Patient178,868x540,Displasia Rendah,Ganas,0.63339084,0.00021960733,0.3663896,0.63339084
+P074 (20).jpg,P074 (20),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9724787,0.026906146,0.0006151737,0.9724787
+P074 (55).jpg,P074 (55),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9980063,0.000847877,0.0011458397,0.9980063
+P074 (52).jpg,P074 (52),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.99982905,0.00010890635,6.1990744e-05,0.99982905
+P074 (35).jpg,P074 (35),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.97359157,0.025183678,0.0012248405,0.97359157
+P074 (31).jpg,P074 (31),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.39080334,0.26655838,0.34263822,0.39080334
+P074 (9).jpg,P074 (9),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Jinak,0.56723934,0.56723934,0.00087330386,0.43188733
+P074 (7).jpg,P074 (7),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9971209,0.002877144,1.8655531e-06,0.9971209
+P074 (25).jpg,P074 (25),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.99845934,0.0014957099,4.5031302e-05,0.99845934
+P074 (43).jpg,P074 (43),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9914956,0.0008155007,0.0076888986,0.9914956
+P074 (21).jpg,P074 (21),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9444744,0.054262944,0.0012626633,0.9444744
+P074 (13).jpg,P074 (13),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9542791,0.044945974,0.0007749674,0.9542791
+P074 (10).jpg,P074 (10),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.77749753,0.22235711,0.00014543973,0.77749753
+P074 (61).jpg,P074 (61),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.97599447,0.023219736,0.00078586745,0.97599447
+P074 (36).jpg,P074 (36),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9845708,0.015352013,7.7234225e-05,0.9845708
+P074 (30).jpg,P074 (30),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.6506858,0.3490606,0.00025358467,0.6506858
+P074 (45).jpg,P074 (45),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.99071246,0.0050298325,0.0042577265,0.99071246
+P074 (37).jpg,P074 (37),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9238377,0.07605936,0.00010296751,0.9238377
+P074 (63).jpg,P074 (63),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9965591,0.0032531067,0.00018784357,0.9965591
+P074 (40).jpg,P074 (40),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.8980323,0.025534067,0.076433636,0.8980323
+P074 (23).jpg,P074 (23),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.87780756,0.122119494,7.2982686e-05,0.87780756
+P074 (39).jpg,P074 (39),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9804018,0.00993547,0.009662699,0.9804018
+P074 (4).jpg,P074 (4),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.99855524,0.001440539,4.1305243e-06,0.99855524
+P074 (49).jpg,P074 (49),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9980186,0.0018302661,0.0001510759,0.9980186
+P074 (34).jpg,P074 (34),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.98567593,0.014314363,9.676354e-06,0.98567593
+P074 (58).jpg,P074 (58),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.93759143,0.013078775,0.049329896,0.93759143
+P074 (26).jpg,P074 (26),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.973883,0.020473959,0.0056431247,0.973883
+P074 (44).jpg,P074 (44),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.99681455,0.00019033147,0.0029951087,0.99681455
+P074 (57).jpg,P074 (57),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.8834852,0.016122898,0.10039197,0.8834852
+P074 (8).jpg,P074 (8),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9700219,0.029355621,0.0006224784,0.9700219
+P074 (66).jpg,P074 (66),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9986162,0.0002937266,0.0010900723,0.9986162
+P074 (46).jpg,P074 (46),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9998685,0.00011312546,1.8348203e-05,0.9998685
+P074 (41).jpg,P074 (41),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9567904,0.034396973,0.008812638,0.9567904
+P074 (33).jpg,P074 (33),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.96578115,0.032892797,0.0013260603,0.96578115
+P074 (22).jpg,P074 (22),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.91326016,0.086687066,5.2828225e-05,0.91326016
+P074 (53).jpg,P074 (53),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.98225904,0.017697617,4.33225e-05,0.98225904
+P074 (1).jpg,P074 (1),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9995229,0.00046494612,1.2189879e-05,0.9995229
+P074 (50).jpg,P074 (50),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9966528,0.0028552306,0.00049199205,0.9966528
+P074 (48).jpg,P074 (48),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9966807,0.0030328706,0.00028648323,0.9966807
+P074 (38).jpg,P074 (38),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9888996,0.008967861,0.002132569,0.9888996
+P074 (42).jpg,P074 (42),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9813969,0.003497562,0.015105533,0.9813969
+P074 (3).jpg,P074 (3),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9987992,0.0011345212,6.631227e-05,0.9987992
+P074 (27).jpg,P074 (27),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.96615213,0.030829476,0.003018346,0.96615213
+P074 (56).jpg,P074 (56),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.87988454,0.022143014,0.09797248,0.87988454
+P074 (14).jpg,P074 (14),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.99011993,0.009750112,0.00012996771,0.99011993
+P074 (65).jpg,P074 (65),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9973232,0.0020070034,0.00066983036,0.9973232
+P074 (29).jpg,P074 (29),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9392878,0.060678337,3.3974455e-05,0.9392878
+P074 (6).jpg,P074 (6),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.999479,0.0005203282,7.041318e-07,0.999479
+P074 (60).jpg,P074 (60),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.99938726,0.00061205233,7.011792e-07,0.99938726
+P074 (11).jpg,P074 (11),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Jinak,0.5925998,0.5925998,0.0010791087,0.40632108
+P074 (59).jpg,P074 (59),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9916509,0.0026336894,0.005715437,0.9916509
+P074 (24).jpg,P074 (24),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9992816,0.00071792986,4.612351e-07,0.9992816
+P074 (62).jpg,P074 (62),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.96492165,0.023820112,0.011258158,0.96492165
+P074 (54).jpg,P074 (54),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9937109,0.004906785,0.0013822496,0.9937109
+P074 (18).jpg,P074 (18),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9835856,0.01632213,9.227998e-05,0.9835856
+P074 (19).jpg,P074 (19),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9208186,0.07908481,9.664222e-05,0.9208186
+P074 (15).jpg,P074 (15),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.99673426,0.00304026,0.00022555406,0.99673426
+P074 (28).jpg,P074 (28),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9171448,0.08256037,0.00029481543,0.9171448
+P074 (47).jpg,P074 (47),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.999411,0.0005247972,6.42138e-05,0.999411
+P074 (64).jpg,P074 (64),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9962651,0.0028409732,0.000893972,0.9962651
+P074 (5).jpg,P074 (5),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.998884,0.0011134363,2.4633957e-06,0.998884
+P074 (16).jpg,P074 (16),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.94311297,0.056884393,2.5317308e-06,0.94311297
+P074 (51).jpg,P074 (51),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.999818,0.00014358477,3.8400016e-05,0.999818
+P074 (12).jpg,P074 (12),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.97957313,0.020307617,0.00011928265,0.97957313
+P074 (2).jpg,P074 (2),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.97419804,0.025647752,0.00015417939,0.97419804
+P074 (17).jpg,P074 (17),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.83282393,0.16715002,2.608849e-05,0.83282393
+P074 (32).jpg,P074 (32),Benign,Low_grade_dysplasia,1,Patient074,1280x1008,Displasia Rendah,Ganas,0.9811895,0.017609626,0.0012009345,0.9811895
+P119 (8).jpg,P119 (8),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9786789,0.9786789,0.021314813,6.2769345e-06
+P119 (51).jpg,P119 (51),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9740839,0.9740839,0.011065958,0.014850115
+P119 (42).jpg,P119 (42),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9381821,0.9381821,0.0023421135,0.059475705
+P119 (24).jpg,P119 (24),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.63454497,0.63454497,0.061523236,0.30393177
+P119 (67).jpg,P119 (67),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9957188,0.9957188,0.0041109333,0.00017036499
+P119 (43).jpg,P119 (43),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9802744,0.9802744,0.00014008972,0.019585473
+P119 (70).jpg,P119 (70),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9952474,0.9952474,0.0045984127,0.00015424956
+P119 (58).jpg,P119 (58),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99949133,0.99949133,0.00048529622,2.3411205e-05
+P119 (40).jpg,P119 (40),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.91697735,0.91697735,0.0049006743,0.078121975
+P119 (49).jpg,P119 (49),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9399623,0.9399623,0.0051479484,0.054889753
+P119 (9).jpg,P119 (9),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9983734,0.9983734,0.0016193573,7.288164e-06
+P119 (10).jpg,P119 (10),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9836933,0.9836933,0.004258622,0.012048038
+P119 (52).jpg,P119 (52),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.8068392,0.8068392,0.038409747,0.15475114
+P119 (26).jpg,P119 (26),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.8697854,0.8697854,0.04889467,0.08131986
+P119 (6).jpg,P119 (6),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.996807,0.996807,0.0031875605,5.4188495e-06
+P119 (61).jpg,P119 (61),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99966824,0.99966824,0.00027102622,6.0758946e-05
+P119 (29).jpg,P119 (29),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Ganas,0.5811419,0.4137669,0.0050912304,0.5811419
+P119 (68).jpg,P119 (68),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99585414,0.99585414,0.0040657413,8.012175e-05
+P119 (39).jpg,P119 (39),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9956132,0.9956132,0.00063877826,0.003747987
+P119 (65).jpg,P119 (65),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99918514,0.99918514,0.00074479263,6.99825e-05
+P119 (50).jpg,P119 (50),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9071902,0.9071902,0.0023374974,0.0904723
+P119 (44).jpg,P119 (44),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99798226,0.99798226,2.7369419e-05,0.0019902962
+P119 (31).jpg,P119 (31),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Ganas,0.74432844,0.25269255,0.0029790415,0.74432844
+P119 (48).jpg,P119 (48),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9885589,0.9885589,0.0022896568,0.009151555
+P119 (20).jpg,P119 (20),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.90560216,0.90560216,0.09439113,6.6600232e-06
+P119 (79).jpg,P119 (79),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.999032,0.999032,0.0009494913,1.846399e-05
+P119 (74).jpg,P119 (74),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.98415506,0.98415506,0.014756764,0.0010881216
+P119 (33).jpg,P119 (33),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Ganas,0.75798976,0.23206317,0.00994701,0.75798976
+P119 (73).jpg,P119 (73),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9992281,0.9992281,0.00057442655,0.00019750312
+P119 (64).jpg,P119 (64),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99970216,0.99970216,0.00026172656,3.6098547e-05
+P119 (63).jpg,P119 (63),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9985947,0.9985947,0.0013886014,1.6644799e-05
+P119 (5).jpg,P119 (5),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99705815,0.99705815,0.0029382654,3.513653e-06
+P119 (13).jpg,P119 (13),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.98962957,0.98962957,0.008712711,0.0016577806
+P119 (18).jpg,P119 (18),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9948797,0.9948797,0.0050461367,7.4130934e-05
+P119 (56).jpg,P119 (56),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.89193684,0.89193684,0.004612112,0.10345106
+P119 (11).jpg,P119 (11),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.923032,0.923032,0.02917765,0.047790352
+P119 (4).jpg,P119 (4),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9991874,0.9991874,0.00081005564,2.5501006e-06
+P119 (27).jpg,P119 (27),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.95430106,0.95430106,0.002872246,0.042826682
+P119 (62).jpg,P119 (62),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99986005,0.99986005,0.0001119521,2.7960306e-05
+P119 (71).jpg,P119 (71),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9961092,0.9961092,0.00376592,0.0001248916
+P119 (69).jpg,P119 (69),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9978255,0.9978255,0.0021213668,5.3146243e-05
+P119 (30).jpg,P119 (30),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.6421008,0.6421008,0.006857172,0.35104206
+P119 (75).jpg,P119 (75),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.98784596,0.98784596,0.0111491205,0.0010049416
+P119 (7).jpg,P119 (7),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99453604,0.99453604,0.0053854086,7.8654084e-05
+P119 (25).jpg,P119 (25),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9048755,0.9048755,0.03937875,0.05574566
+P119 (78).jpg,P119 (78),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99967825,0.99967825,0.00028267398,3.9052797e-05
+P119 (12).jpg,P119 (12),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.8726998,0.8726998,0.12304781,0.004252412
+P119 (15).jpg,P119 (15),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9732239,0.9732239,0.026200524,0.0005755916
+P119 (45).jpg,P119 (45),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9923441,0.9923441,0.0002790462,0.0073768795
+P119 (28).jpg,P119 (28),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.6127998,0.6127998,0.0415401,0.34566012
+P119 (77).jpg,P119 (77),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9934093,0.9934093,0.0060854265,0.0005053266
+P119 (76).jpg,P119 (76),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9871408,0.9871408,0.0037256877,0.009133583
+P119 (57).jpg,P119 (57),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.8390286,0.8390286,0.006077706,0.15489364
+P119 (23).jpg,P119 (23),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.67257273,0.67257273,0.027008194,0.30041912
+P119 (3).jpg,P119 (3),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99119085,0.99119085,0.008804004,5.117194e-06
+P119 (32).jpg,P119 (32),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.5703046,0.5703046,0.009831671,0.41986376
+P119 (2).jpg,P119 (2),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.97689223,0.97689223,0.023083214,2.4567533e-05
+P119 (46).jpg,P119 (46),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9775229,0.9775229,0.00042799278,0.022049127
+P119 (22).jpg,P119 (22),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.6541926,0.6541926,0.10516608,0.2406413
+P119 (34).jpg,P119 (34),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Ganas,0.6171552,0.3472144,0.035630424,0.6171552
+P119 (37).jpg,P119 (37),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.98111224,0.98111224,0.0003776075,0.018510083
+P119 (54).jpg,P119 (54),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.92982495,0.92982495,0.038189698,0.031985443
+P119 (80).jpg,P119 (80),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9998753,0.9998753,9.926942e-05,2.5394276e-05
+P119 (35).jpg,P119 (35),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Ganas,0.5902428,0.38871416,0.02104308,0.5902428
+P119 (38).jpg,P119 (38),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.6588426,0.6588426,0.07130377,0.26985353
+P119 (16).jpg,P119 (16),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9337163,0.9337163,0.056121167,0.01016246
+P119 (72).jpg,P119 (72),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9975714,0.9975714,0.0022642734,0.00016429159
+P119 (47).jpg,P119 (47),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9473392,0.9473392,0.0036327117,0.049028095
+P119 (41).jpg,P119 (41),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.8164214,0.8164214,0.0050286846,0.17854989
+P119 (14).jpg,P119 (14),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.97826207,0.97826207,0.021244057,0.0004938583
+P119 (66).jpg,P119 (66),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9978422,0.9978422,0.0021065886,5.113182e-05
+P119 (60).jpg,P119 (60),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9998859,0.9998859,7.205397e-05,4.193134e-05
+P119 (53).jpg,P119 (53),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.80006206,0.80006206,0.009358504,0.19057947
+P119 (36).jpg,P119 (36),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.54939747,0.54939747,0.04612944,0.4044731
+P119 (59).jpg,P119 (59),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99991167,0.99991167,3.745808e-05,5.0893264e-05
+P119 (17).jpg,P119 (17),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.9505796,0.9505796,0.03829506,0.011125287
+P119 (1).jpg,P119 (1),Benign,Low_grade_dysplasia,1,Patient119,720x544,Displasia Rendah,Jinak,0.99795616,0.99795616,0.0020419115,1.8943493e-06
+P002 (60).jpg,P002 (60),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9974993,0.9974993,0.0023581844,0.00014252601
+P002 (110).jpg,P002 (110),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9991886,0.9991886,0.00011385763,0.00069751113
+P002 (77).jpg,P002 (77),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99978274,0.99978274,0.0002154205,1.9195063e-06
+P002 (83).jpg,P002 (83),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99996805,0.99996805,9.248778e-06,2.265334e-05
+P002 (86).jpg,P002 (86),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99999547,0.99999547,3.899995e-06,5.4810215e-07
+P002 (74).jpg,P002 (74),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9517021,0.9517021,0.048275,2.289083e-05
+P002 (91).jpg,P002 (91),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99996865,0.99996865,7.9302035e-06,2.3375413e-05
+P002 (66).jpg,P002 (66),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99519086,0.99519086,0.004744203,6.49224e-05
+P002 (68).jpg,P002 (68),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99998975,0.99998975,9.909117e-06,3.2689434e-07
+P002 (65).jpg,P002 (65),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9990945,0.9990945,0.0001047847,0.00080067466
+P002 (104).jpg,P002 (104),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.98005116,0.98005116,0.019893628,5.517879e-05
+P002 (76).jpg,P002 (76),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99984586,0.99984586,0.00015408838,1.257966e-08
+P002 (93).jpg,P002 (93),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99991596,0.99991596,6.254868e-05,2.1435837e-05
+P002 (106).jpg,P002 (106),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9999726,0.9999726,2.0323889e-05,7.1708773e-06
+P002 (105).jpg,P002 (105),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99853814,0.99853814,0.0009944796,0.00046730362
+P002 (81).jpg,P002 (81),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99998784,0.99998784,1.1119911e-05,1.0321952e-06
+P002 (96).jpg,P002 (96),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9999691,0.9999691,9.907702e-06,2.0983269e-05
+P002 (103).jpg,P002 (103),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9989272,0.9989272,0.00036190456,0.0007108706
+P002 (98).jpg,P002 (98),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99989474,0.99989474,8.884499e-05,1.6411395e-05
+P002 (82).jpg,P002 (82),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9999995,0.9999995,4.2667776e-07,5.5628337e-08
+P002 (67).jpg,P002 (67),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99142003,0.99142003,0.008391113,0.00018883444
+P002 (63).jpg,P002 (63),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99756026,0.99756026,0.002107049,0.0003327367
+P002 (89).jpg,P002 (89),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99996996,0.99996996,2.9052588e-05,1.0044171e-06
+P002 (64).jpg,P002 (64),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9995067,0.9995067,0.00020266192,0.00029055378
+P002 (97).jpg,P002 (97),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99975044,0.99975044,1.723115e-05,0.00023226233
+P002 (108).jpg,P002 (108),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.92364717,0.92364717,0.00034739432,0.07600548
+P002 (107).jpg,P002 (107),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99995923,0.99995923,2.393237e-05,1.6857966e-05
+P002 (79).jpg,P002 (79),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9995178,0.9995178,0.0004779607,4.3257323e-06
+P002 (102).jpg,P002 (102),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9954543,0.9954543,0.0016469997,0.0028987057
+P002 (84).jpg,P002 (84),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99987245,0.99987245,0.00011718848,1.0416574e-05
+P002 (92).jpg,P002 (92),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.999634,0.999634,0.00017458035,0.00019142563
+P002 (88).jpg,P002 (88),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9999676,0.9999676,3.1611457e-05,7.9358267e-07
+P002 (69).jpg,P002 (69),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9999832,0.9999832,1.6642496e-05,1.3602225e-07
+P002 (78).jpg,P002 (78),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9997602,0.9997602,0.00023967428,1.2495968e-07
+P002 (58).jpg,P002 (58),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9997415,0.9997415,0.0001476305,0.00011082657
+P002 (1).jpg,P002 (1),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9999993,0.9999993,4.999311e-07,2.870622e-07
+P002 (111).jpg,P002 (111),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99998915,0.99998915,1.0194839e-05,6.2465796e-07
+P002 (101).jpg,P002 (101),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99988997,0.99988997,4.055256e-05,6.953129e-05
+P002 (80).jpg,P002 (80),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9996692,0.9996692,0.000325959,4.8381403e-06
+P002 (73).jpg,P002 (73),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9910425,0.9910425,0.008941113,1.6469869e-05
+P002 (57).jpg,P002 (57),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99639493,0.99639493,0.0035322418,7.282581e-05
+P002 (71).jpg,P002 (71),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9989504,0.9989504,0.0010492743,3.5878347e-07
+P002 (94).jpg,P002 (94),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99752563,0.99752563,0.00012460438,0.0023497515
+P002 (95).jpg,P002 (95),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9999149,0.9999149,2.6473822e-06,8.246226e-05
+P002 (62).jpg,P002 (62),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9997793,0.9997793,4.3619548e-05,0.00017709234
+P002 (100).jpg,P002 (100),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9995485,0.9995485,0.0003519115,9.9592115e-05
+P002 (87).jpg,P002 (87),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99994123,0.99994123,5.8719743e-05,5.3788995e-08
+P002 (72).jpg,P002 (72),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99933165,0.99933165,0.00066694035,1.4008749e-06
+P002 (99).jpg,P002 (99),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9999063,0.9999063,1.5079432e-05,7.849476e-05
+P002 (85).jpg,P002 (85),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99990773,0.99990773,8.6443e-05,5.851561e-06
+P002 (90).jpg,P002 (90),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9999975,0.9999975,2.4813532e-06,4.4428132e-09
+P002 (70).jpg,P002 (70),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99740714,0.99740714,0.0025890218,3.819206e-06
+P002 (109).jpg,P002 (109),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.95436656,0.95436656,0.00018543976,0.045448005
+P002 (59).jpg,P002 (59),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99978536,0.99978536,0.00018342922,3.120791e-05
+P002 (75).jpg,P002 (75),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.9999062,0.9999062,9.36878e-05,1.0590609e-07
+P002 (61).jpg,P002 (61),Benign,Low_grade_dysplasia,1,Patient002,1280x1008,Displasia Rendah,Jinak,0.99417806,0.99417806,0.0053002574,0.00052164873
+P195 (43).jpg,P195 (43),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Ganas,0.8136933,0.0013235064,0.18498322,0.8136933
+P195 (38).jpg,P195 (38),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Jinak,0.8862509,0.8862509,0.1123788,0.0013702515
+P195 (33).jpg,P195 (33),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Ganas,0.9417348,0.054811306,0.0034539052,0.9417348
+P195 (29).jpg,P195 (29),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Ganas,0.7344618,0.008304536,0.25723365,0.7344618
+P195 (23).jpg,P195 (23),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Jinak,0.75323915,0.75323915,0.11203136,0.13472953
+P195 (25).jpg,P195 (25),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Jinak,0.50656676,0.50656676,0.33374634,0.1596869
+P195 (12).jpg,P195 (12),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Ganas,0.45785725,0.31270897,0.22943375,0.45785725
+P195 (22).jpg,P195 (22),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Jinak,0.7908628,0.7908628,0.17844507,0.030692162
+P195 (31).jpg,P195 (31),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Ganas,0.6331629,0.072495654,0.29434142,0.6331629
+P195 (19).jpg,P195 (19),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Ganas,0.7599411,0.033067204,0.20699175,0.7599411
+P195 (34).jpg,P195 (34),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Ganas,0.9025581,0.09712669,0.00031509594,0.9025581
+P195 (32).jpg,P195 (32),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Ganas,0.9014385,0.093036674,0.005524824,0.9014385
+P195 (18).jpg,P195 (18),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Ganas,0.50506705,0.09409836,0.40083462,0.50506705
+P195 (39).jpg,P195 (39),Benign,Low_grade_dysplasia,1,Patient195,1736x1080,Displasia Rendah,Jinak,0.8335203,0.8335203,0.16330706,0.0031726458
+P152 (3).jpg,P152 (3),Benign,Low_grade_dysplasia,1,Patient152,868x540,Displasia Rendah,Ganas,0.67575747,0.32391697,0.00032552035,0.67575747
+P152 (5).jpg,P152 (5),Benign,Low_grade_dysplasia,1,Patient152,868x540,Displasia Rendah,Ganas,0.70842963,0.28084052,0.010729897,0.70842963
+P152 (2).jpg,P152 (2),Benign,Low_grade_dysplasia,1,Patient152,868x540,Displasia Rendah,Jinak,0.6783737,0.6783737,0.00011808784,0.3215082
+P152 (4).jpg,P152 (4),Benign,Low_grade_dysplasia,1,Patient152,868x540,Displasia Rendah,Jinak,0.49879336,0.49879336,0.009433885,0.49177277
+P152 (1).jpg,P152 (1),Benign,Low_grade_dysplasia,1,Patient152,868x540,Displasia Rendah,Ganas,0.95277786,0.03573171,0.011490463,0.95277786
+P029 (15).jpg,P029 (15),Benign,Reinkes_edema,0,Patient029,1280x1008,Jinak,Displasia Rendah,0.9724132,0.02750447,0.9724132,8.2297425e-05
+P139 (55).jpg,P139 (55),Benign,Reinkes_edema,0,Patient139,1280x1008,Jinak,Ganas,0.5117383,0.486684,0.001577711,0.5117383
+P139 (18).jpg,P139 (18),Benign,Reinkes_edema,0,Patient139,1280x1008,Jinak,Displasia Rendah,0.6637639,0.33610126,0.6637639,0.00013492402
+P139 (54).jpg,P139 (54),Benign,Reinkes_edema,0,Patient139,1280x1008,Jinak,Ganas,0.71794856,0.2758479,0.0062035215,0.71794856
+P139 (16).jpg,P139 (16),Benign,Reinkes_edema,0,Patient139,1280x1008,Jinak,Displasia Rendah,0.8196276,0.18021454,0.8196276,0.00015781778
+P139 (17).jpg,P139 (17),Benign,Reinkes_edema,0,Patient139,1280x1008,Jinak,Displasia Rendah,0.98293775,0.01702419,0.98293775,3.800891e-05
+P139 (50).jpg,P139 (50),Benign,Reinkes_edema,0,Patient139,1280x1008,Jinak,Ganas,0.5142251,0.44443378,0.041341133,0.5142251
+P102 (70).jpg,P102 (70),Benign,Reinkes_edema,0,Patient102,1280x1008,Jinak,Displasia Rendah,0.6233045,0.20912807,0.6233045,0.16756748
+P102 (5).jpg,P102 (5),Benign,Reinkes_edema,0,Patient102,1280x1008,Jinak,Ganas,0.4996093,0.49539846,0.004992294,0.4996093
+P102 (65).jpg,P102 (65),Benign,Reinkes_edema,0,Patient102,1280x1008,Jinak,Ganas,0.6808846,0.31239194,0.006723416,0.6808846
+P102 (89).jpg,P102 (89),Benign,Reinkes_edema,0,Patient102,1280x1008,Jinak,Displasia Rendah,0.84683573,0.071050204,0.84683573,0.08211412
+P102 (87).jpg,P102 (87),Benign,Reinkes_edema,0,Patient102,1280x1008,Jinak,Displasia Rendah,0.62440205,0.3541756,0.62440205,0.021422355
+P102 (40).jpg,P102 (40),Benign,Reinkes_edema,0,Patient102,1280x1008,Jinak,Ganas,0.65527534,0.3286612,0.016063457,0.65527534
+P102 (34).jpg,P102 (34),Benign,Reinkes_edema,0,Patient102,1280x1008,Jinak,Ganas,0.37452802,0.33512175,0.29035026,0.37452802
+P102 (86).jpg,P102 (86),Benign,Reinkes_edema,0,Patient102,1280x1008,Jinak,Displasia Rendah,0.68739516,0.06479969,0.68739516,0.24780515
+P102 (90).jpg,P102 (90),Benign,Reinkes_edema,0,Patient102,1280x1008,Jinak,Displasia Rendah,0.6694274,0.32132027,0.6694274,0.00925235
+P102 (26).jpg,P102 (26),Benign,Reinkes_edema,0,Patient102,1280x1008,Jinak,Ganas,0.530516,0.46925002,0.00023394161,0.530516
+P184 (60).jpg,P184 (60),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9993036,0.0006923132,4.0076416e-06,0.9993036
+P184 (19).jpg,P184 (19),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.56173545,0.4382187,4.5889057e-05,0.56173545
+P184 (70).jpg,P184 (70),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99970645,0.00028838136,5.098305e-06,0.99970645
+P184 (87).jpg,P184 (87),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9999939,4.8058832e-06,1.3658744e-06,0.9999939
+P184 (68).jpg,P184 (68),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99959546,0.00039742066,7.14197e-06,0.99959546
+P184 (23).jpg,P184 (23),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99893516,0.0010648258,3.629251e-09,0.99893516
+P184 (2).jpg,P184 (2),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.8344995,0.16395113,0.0015493638,0.8344995
+P184 (66).jpg,P184 (66),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9998673,0.0001326553,2.8529996e-08,0.9998673
+P184 (75).jpg,P184 (75),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9953616,0.0046293247,9.046199e-06,0.9953616
+P184 (76).jpg,P184 (76),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.98921496,0.010784686,3.160777e-07,0.98921496
+P184 (31).jpg,P184 (31),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.81382674,0.18615565,1.756462e-05,0.81382674
+P184 (24).jpg,P184 (24),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9999571,4.287436e-05,1.5942725e-09,0.9999571
+P184 (21).jpg,P184 (21),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.92724764,0.07275229,8.95016e-08,0.92724764
+P184 (13).jpg,P184 (13),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9892805,0.010719251,2.761998e-07,0.9892805
+P184 (59).jpg,P184 (59),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9996008,0.0003731995,2.5953359e-05,0.9996008
+P184 (85).jpg,P184 (85),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9997775,0.00021897226,3.62655e-06,0.9997775
+P184 (67).jpg,P184 (67),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9999598,3.8856026e-05,1.319461e-06,0.9999598
+P184 (69).jpg,P184 (69),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9998604,0.00013440459,5.1304446e-06,0.9998604
+P184 (17).jpg,P184 (17),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.71804076,0.2819499,9.324515e-06,0.71804076
+P184 (73).jpg,P184 (73),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.999881,0.00011654906,2.4204078e-06,0.999881
+P184 (65).jpg,P184 (65),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99980456,0.00019509785,3.0636596e-07,0.99980456
+P184 (32).jpg,P184 (32),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.8062628,0.19372238,1.4817035e-05,0.8062628
+P184 (14).jpg,P184 (14),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9757193,0.024279844,8.191498e-07,0.9757193
+P184 (71).jpg,P184 (71),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9904919,0.009412239,9.572749e-05,0.9904919
+P184 (86).jpg,P184 (86),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99993455,5.4458273e-05,1.0993233e-05,0.99993455
+P184 (61).jpg,P184 (61),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99789435,0.002103939,1.8173826e-06,0.99789435
+P184 (1).jpg,P184 (1),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.81663746,0.18295039,0.00041206568,0.81663746
+P184 (33).jpg,P184 (33),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.789278,0.21070798,1.4053186e-05,0.789278
+P184 (22).jpg,P184 (22),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.97851926,0.021480726,3.2199152e-09,0.97851926
+P184 (77).jpg,P184 (77),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.873263,0.12673481,2.1602357e-06,0.873263
+P184 (80).jpg,P184 (80),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.7477091,0.24779615,0.0044947355,0.7477091
+P184 (74).jpg,P184 (74),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9984921,0.0015077764,7.5658505e-08,0.9984921
+P184 (64).jpg,P184 (64),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99981767,0.00018150428,8.6606326e-07,0.99981767
+P184 (84).jpg,P184 (84),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.98051846,0.019472403,9.102758e-06,0.98051846
+P184 (12).jpg,P184 (12),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9963225,0.0036770466,5.2059005e-07,0.9963225
+P184 (18).jpg,P184 (18),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9780753,0.0219246,2.9109177e-08,0.9780753
+P184 (9).jpg,P184 (9),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9954788,0.0045153527,5.8488504e-06,0.9954788
+P184 (25).jpg,P184 (25),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99992645,7.3571486e-05,1.2588078e-10,0.99992645
+P184 (78).jpg,P184 (78),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.97491676,0.02504613,3.703939e-05,0.97491676
+P184 (81).jpg,P184 (81),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.58232224,0.40974772,0.007930091,0.58232224
+P184 (16).jpg,P184 (16),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9107107,0.08927591,1.3330402e-05,0.9107107
+P184 (11).jpg,P184 (11),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99789715,0.0021024204,3.0966459e-07,0.99789715
+P184 (79).jpg,P184 (79),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.87716573,0.12273696,9.7235905e-05,0.87716573
+P184 (63).jpg,P184 (63),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99878377,0.0012151215,1.0776307e-06,0.99878377
+P184 (72).jpg,P184 (72),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99776936,0.002227949,2.7706085e-06,0.99776936
+P184 (62).jpg,P184 (62),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9845281,0.015432096,3.9767903e-05,0.9845281
+P184 (27).jpg,P184 (27),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.999992,8.014952e-06,2.6391627e-09,0.999992
+P184 (26).jpg,P184 (26),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9985964,0.0014036609,1.6140586e-10,0.9985964
+P184 (10).jpg,P184 (10),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.99888676,0.0011131257,1.3004407e-07,0.99888676
+P184 (15).jpg,P184 (15),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.9893407,0.010659028,1.86464e-07,0.9893407
+P184 (83).jpg,P184 (83),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.98982036,0.010109063,7.052156e-05,0.98982036
+P184 (82).jpg,P184 (82),Benign,Reinkes_edema,0,Patient184,1736x1080,Jinak,Ganas,0.93395466,0.061446678,0.0045986357,0.93395466

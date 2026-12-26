@@ -1,0 +1,30 @@
+<section class="view" id="v-compare" tabindex="-1" hidden><div class="wrap">
+<div style="padding-top:36px"><h1>Compare the models</h1><p class="serif">Same test set for all of them: {{ "{:,}".format(cmp.test.images) }} images from {{ cmp.test.patients }} patients none of the models trained on.</p></div>
+
+<div class="sec"><h2>Three classes</h2><div class="card scroll"><table class="nums"><thead><tr><th>Model<th>Accuracy<th>Macro-F1<th>F1 per patient{% for c in cmp.classes %}<th>Recall {{ c }}{% endfor %}</thead><tbody>
+{% for m in cmp.models %}<tr><th scope="row">{{ m.name }}<td>{{ "%.3f"|format(m.accuracy) }}<td>{{ "%.3f"|format(m.f1_image) }}<td>{{ "%.3f"|format(m.f1_patient) }}{% for r in m.recall %}<td>{{ "%.3f"|format(r) }}{% endfor %}
+{% endfor %}<tr><th scope="row">Always "Benign"<td>{{ "%.3f"|format(cmp.test.baseline_accuracy) }}<td>n/a<td>n/a<td>1.000<td>0.000<td>0.000</tbody></table></div>
+<p class="mute" style="margin-top:18px">Gaps under about 0.03 to 0.07 macro-F1 are within run-to-run noise on one split. Read close rows as ties.</p></div>
+
+<div class="sec"><h2>Precision</h2><div class="card scroll"><table class="nums"><thead><tr><th>Model{% for c in cmp.classes %}<th>{{ c }}{% endfor %}</thead><tbody>
+{% for m in cmp.models %}<tr><th scope="row">{{ m.name }}{% for p in m.precision %}<td>{{ "%.3f"|format(p) }}{% endfor %}
+{% endfor %}</tbody></table></div></div>
+
+<div class="sec"><h2>Where they get confused</h2><p class="mute" style="margin-bottom:24px">Rows are the true class, columns the predicted class. Colored cells are correct answers.</p><div class="grid">
+{% for m in cmp.models %}<div class="card"><h3>{{ m.name }}</h3><table class="cm"><thead><tr><td>{% for c in cmp.classes %}<th scope="col">{{ c }}{% endfor %}</thead><tbody>
+{% for row in m.confusion %}{% set i = loop.index0 %}<tr><th scope="row">{{ cmp.classes[i] }}{% for n in row %}<td{% if loop.index0 == i %} class="{{ 'tmc'[i] }}"{% endif %}>{{ n }}{% endfor %}{% endfor %}</tbody></table></div>
+{% endfor %}</div></div>
+
+<div class="sec"><h2>Malignant against the rest</h2><div class="card scroll"><table class="nums"><thead><tr><th>Model<th>Accuracy<th>Sensitivity<th>Specificity<th>AUC</thead><tbody>
+{% for m in cmp.models %}<tr><th scope="row">{{ m.name }}{% for k in ['accuracy','sensitivity','specificity','auc'] %}<td>{{ "%.3f"|format(m.binary[k]) }}{% endfor %}
+{% endfor %}<tr><th scope="row">Always "not Malignant"<td>{{ "%.3f"|format(cmp.test.baseline_binary_accuracy) }}<td>0.000<td>1.000<td>n/a</tbody></table></div>
+<p class="mute" style="margin-top:18px">An easier task than the three-class one, because mistakes between Benign and Low-grade disappear. Don't compare these numbers with the first table.</p></div>
+
+<div class="sec"><h2>Accuracy improvement</h2><div class="card scroll"><table><thead><tr><th>Technique<th>Evidence<th>Verdict</thead><tbody>
+{% for r in improvements %}<tr><th scope="row">{{ r.technique }}<td>{{ r.evidence }}<td><b>{{ r.verdict }}</b>
+{% endfor %}</tbody></table></div><p class="mute" style="margin-top:18px">A technique counts only if macro-F1 across five patient-grouped folds rises by more than 0.04. The numbers above come from one test split.</p></div>
+
+<div class="sec"><h2>Training curves</h2><div class="grid two">
+{% for file, name in [('custom_cnn','Custom CNN'),('resnet50v2','ResNet50V2'),('efficientnetb0','EfficientNetB0'),('yolov8s-cls','YOLOv8s-cls')] %}<figure class="card curve"><img src="{{ url_for('static', filename='img/kurva_' ~ file ~ '.png') }}" alt="Accuracy and loss curves of {{ name }}" loading="lazy"><figcaption>{{ name }}</figcaption></figure>
+{% endfor %}</div></div>
+</div></section>

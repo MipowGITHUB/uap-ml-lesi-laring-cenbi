@@ -34,7 +34,6 @@ Machine Learning practicum final exam (UAP), Informatics, Universitas Muhammadiy
 |---|---|
 | Student | Ahmad Nur Mu'minin |
 | Student ID (NIM) | 202310370311089 |
-| Assigned assistant | _TBD_ |
 | Dataset | [CE-NBI, Zenodo record 6674034](https://zenodo.org/records/6674034) |
 | Training notebook | [`notebooks/UAP_ML_2027.ipynb`](notebooks/UAP_ML_2027.ipynb) |
 | Results | [`results/`](results/) |
@@ -227,7 +226,7 @@ A technique counts as an improvement only if mean macro-F1 over five patient-gro
 
 ## 5. Live Demo Link
 
-_Not deployed yet._
+_https://larynx.amaddt.my.id/_
 
 ---
 

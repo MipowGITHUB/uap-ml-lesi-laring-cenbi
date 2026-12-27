@@ -173,6 +173,61 @@ Test set: 1,571 images from 31 patients. Source: [`data/metrics_web.json`](data/
 
 Differences under about 0.03 to 0.07 macro-F1 are within run-to-run noise on one split, so close rows are ties. The per-patient column rests on only 31 patients.
 
+#### 4.1.1 Results per class
+
+Test set: 1,571 images from 31 patients. Support is 817 Benign, 349 Low-grade and 405 Malignant images. Source: `results/reports/classification_report_*.csv`.
+
+**Benign (non-dysplasia)**
+
+| Model | Precision | Recall | F1 |
+|---|---|---|---|
+| Custom CNN | 0.733 | 0.677 | 0.704 |
+| ResNet50V2 | 0.767 | 0.856 | 0.809 |
+| EfficientNetB0 | 0.798 | 0.879 | 0.836 |
+| YOLOv8s-cls | 0.766 | 0.853 | 0.807 |
+| Mean of 4 models | 0.776 | 0.890 | 0.829 |
+
+EfficientNetB0 has the best F1 among the single models. All three pretrained models stay above 0.80 F1, and the Custom CNN trails by about 0.10.
+
+**Low-grade dysplasia**
+
+| Model | Precision | Recall | F1 |
+|---|---|---|---|
+| Custom CNN | 0.521 | 0.470 | 0.494 |
+| ResNet50V2 | 0.439 | 0.430 | 0.434 |
+| EfficientNetB0 | 0.426 | 0.436 | 0.431 |
+| YOLOv8s-cls | 0.626 | 0.364 | 0.460 |
+| Mean of 4 models | 0.645 | 0.370 | 0.470 |
+
+No model passes 0.50 F1. The Custom CNN has the best F1 and recall here, and YOLOv8s-cls has the best precision with the lowest recall. YOLOv8s-cls rarely predicts this class, but when it does, it is right more often.
+
+**Malignant**
+
+| Model | Precision | Recall | F1 |
+|---|---|---|---|
+| Custom CNN | 0.432 | 0.536 | 0.479 |
+| ResNet50V2 | 0.642 | 0.504 | 0.564 |
+| EfficientNetB0 | 0.535 | 0.415 | 0.467 |
+| YOLOv8s-cls | 0.583 | 0.659 | 0.619 |
+| Mean of 4 models | 0.629 | 0.674 | 0.651 |
+
+YOLOv8s-cls has the best F1 and recall among the single models. ResNet50V2 has the best precision. EfficientNetB0 misses the most Malignant images.
+
+#### 4.1.2 Strengths and weaknesses
+
+| Model | Parameters | CPU latency per image | Strength | Weakness |
+|---|---|---|---|---|
+| Custom CNN | 423,139 | 62 ms | Smallest model, no pretrained weights, Grad-CAM available | Lowest accuracy (0.595), 189 Benign images called Malignant |
+| ResNet50V2 | 23,570,947 | 273 ms | Highest Malignant precision (0.642), Grad-CAM available | Largest and slowest, Low-grade recall 0.430 |
+| EfficientNetB0 | 4,053,414 | 115 ms | Best Benign F1 (0.836), Grad-CAM available | Lowest Malignant recall among pretrained models (0.415) |
+| YOLOv8s-cls | 5,084,579 | 24 ms | Best accuracy (0.694) and macro-F1 (0.629) among single models, fastest, best Malignant recall (0.659) | Lowest Low-grade recall (0.364), no Grad-CAM, trained with a different pipeline |
+
+Latency was measured on CPU with 300 test images.
+
+#### 4.1.3 Fairness of the comparison
+
+The three Keras models share one recipe: same augmentation, same balanced sampler, same callbacks and the same two-stage fine-tuning. They form a controlled comparison. YOLOv8s-cls runs through the Ultralytics pipeline, which differs in augmentation, sampling, early-stopping criterion, frozen depth and learning-rate schedule. Its lead over the Keras models therefore does not prove that the architecture is better. Differences among the pretrained models stay within run-to-run noise on one split (about 0.03 to 0.07 macro-F1).
+
 ### 4.2 Curves and confusion matrices
 
 ![Confusion matrices](results/confusion/confusion_semua_model.png)

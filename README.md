@@ -314,6 +314,8 @@ These nine files are in [`static/samples/`](static/samples/) and can be clicked 
 | Low-grade dysplasia | ![low-grade 1](static/samples/low_grade_1.jpg) | ![low-grade 2](static/samples/low_grade_2.jpg) | ![low-grade 3](static/samples/low_grade_3.jpg) |
 | Malignant | ![malignant 1](static/samples/malignant_1.jpg) | ![malignant 2](static/samples/malignant_2.jpg) | ![malignant 3](static/samples/malignant_3.jpg) |
 
+Or generate your own image with [Larynx GAN](https://larynx-gan.streamlit.app/), save it, then upload it on the Demo page. Generated images are synthetic and have no true diagnosis.
+
 What the deployed models answer (**bold** is correct):
 
 | File | Custom CNN | ResNet50V2 | EfficientNetB0 | YOLOv8s-cls |

@@ -52,7 +52,7 @@ Two properties of the data shape this project:
 1. Compare one network trained from scratch with three pretrained networks on the same split.
 2. Report accuracy, precision, recall, F1, training curves and confusion matrices.
 3. Show where the models fail.
-4. Serve the models in a Flask web app with upload and camera input, Grad-CAM, a comparison page, and a check that turns away images that are not laryngeal NBI.
+4. Serve the models in a Flask web app with upload and camera input, side-by-side answers from several models, Grad-CAM, a comparison page, and a check that turns away images that are not laryngeal NBI.
 
 ### 1.4 Dataset
 
@@ -123,7 +123,7 @@ flowchart LR
   A[Image] --> B[EXIF, RGB, 224 x 224]
   B --> C{Looks like laryngeal NBI?}
   C -- no --> D[No prediction]
-  C -- yes --> E[Chosen model]
+  C -- yes --> E[One or more chosen models]
   E --> F[Class probabilities]
   E --> G[Grad-CAM, Keras models]
 ```
@@ -238,12 +238,66 @@ _https://larynx.amaddt.my.id/_
 | **Demo** | **Compare** |
 | ![Demo](docs/screenshots/demo.png) | ![Compare](docs/screenshots/compare.png) |
 
-Upload several images, take a photo or paste a screenshot, pick a model, and read the class probabilities. Images are processed in memory and not saved. The interface has light and dark themes.
+Images are processed in memory and not saved. The interface has light and dark themes and adapts to phones.
+
+### 6.1 How to use the demo
+
+1. **Add an image.** Open the Demo page, then upload, drop, paste (Ctrl+V) or take a photo. Without an image of your own, click a sample.
+2. **Check the image.** Use a laryngeal NBI frame, JPG or PNG, under 8 MB. Crop away wide borders and menus.
+3. **Pick models.** Tick one model for a single answer, or several to compare them. *Select all* ticks all four.
+4. **Press Analyze and read the answers.** Each model's class, probabilities and time appear as soon as it finishes, with a line that says whether the models agree. *Show Grad-CAM* puts the heat maps of the Keras models side by side.
+
+To add a model after a run, tick it and press Analyze again. Only the new model runs.
+
+### 6.2 Sample images
+
+These nine files are in [`static/samples/`](static/samples/) and can be clicked on the Demo page. The notebook drew them at random from the test set, three per class, so no model trained on these patients. They were not picked for good results.
+
+| True class | Sample 1 | Sample 2 | Sample 3 |
+|---|---|---|---|
+| Benign | ![benign 1](static/samples/benign_1.jpg) | ![benign 2](static/samples/benign_2.jpg) | ![benign 3](static/samples/benign_3.jpg) |
+| Low-grade dysplasia | ![low-grade 1](static/samples/low_grade_1.jpg) | ![low-grade 2](static/samples/low_grade_2.jpg) | ![low-grade 3](static/samples/low_grade_3.jpg) |
+| Malignant | ![malignant 1](static/samples/malignant_1.jpg) | ![malignant 2](static/samples/malignant_2.jpg) | ![malignant 3](static/samples/malignant_3.jpg) |
+
+What the deployed models answer (**bold** is correct):
+
+| File | Custom CNN | ResNet50V2 | EfficientNetB0 | YOLOv8s-cls |
+|---|---|---|---|---|
+| `benign_1.jpg` | **Benign 0.86** | **Benign 0.95** | **Benign 0.69** | **Benign 0.83** |
+| `benign_2.jpg` | **Benign 0.76** | **Benign 0.99** | **Benign 0.86** | **Benign 1.00** |
+| `benign_3.jpg` | **Benign 0.82** | **Benign 0.95** | **Benign 0.86** | **Benign 0.99** |
+| `low_grade_1.jpg` | Benign 0.58 | Benign 0.84 | **Low-grade 0.45** | Benign 1.00 |
+| `low_grade_2.jpg` | **Low-grade 0.50** | **Low-grade 0.82** | **Low-grade 0.77** | Malignant 0.69 |
+| `low_grade_3.jpg` | Benign 0.94 | Benign 0.93 | Benign 0.95 | Benign 1.00 |
+| `malignant_1.jpg` | **Malignant 0.79** | **Malignant 0.61** | **Malignant 0.59** | **Malignant 1.00** |
+| `malignant_2.jpg` | Low-grade 0.40 | **Malignant 0.73** | Benign 0.58 | Benign 0.86 |
+| `malignant_3.jpg` | **Malignant 0.77** | **Malignant 0.89** | **Malignant 0.52** | **Malignant 1.00** |
+| `not_larynx.png` (a chart) | Rejected | Rejected | Rejected | Rejected |
+
+### 6.3 Frequently asked questions
+
+**Which images can the models read?** Contact-endoscopy NBI images of the larynx, like the samples above. The models know three classes only.
+
+**Why does my image get "No prediction"?** The image check found it too different from the training images. Ordinary photos are turned away, and so are most screenshots with a wide border. Crop to the endoscopy picture and try again.
+
+**Why do the models disagree?** They have different designs and make different mistakes. Low-grade dysplasia is the hardest class (see [4.5](#45-error-analysis)).
+
+**Which model should I pick?** YOLOv8s-cls has the highest single-model accuracy on the test set (0.694), but close scores count as ties. Select all four to see how much they agree.
+
+**Does a high probability mean the answer is right?** No. YOLOv8s-cls is often very sure when it is wrong.
+
+**Why is there no Grad-CAM for YOLOv8s-cls?** The app implements Grad-CAM for the three Keras models only.
+
+**Why does the camera not open?** Browsers allow it only on `localhost` or HTTPS.
+
+**Can I use this for a diagnosis?** No. It is a course project, not a medical device.
+
+### 6.4 API
 
 | Method | Path | Purpose |
 |---|---|---|
 | GET | `/` | The web app |
-| POST | `/api/predict` | `files` (1 to 8 JPG or PNG, 8 MB each) and `model` (`custom_cnn`, `resnet50v2`, `efficientnetb0`, `yolov8s_cls`) |
+| POST | `/api/predict` | `files` (1 to 8 JPG or PNG, 8 MB each) and `model` (`custom_cnn`, `resnet50v2`, `efficientnetb0`, `yolov8s_cls`). One model per request; the Demo page sends one request per model |
 | POST | `/api/gradcam` | `file` and `model` (Keras models only) |
 | GET | `/api/metrics` | Metrics written by the notebook |
 | GET | `/healthz` | Health check |
@@ -265,7 +319,7 @@ Upload several images, take a photo or paste a screenshot, pick a model, and rea
 ├── results/             # curves, confusion matrices, reports, errors, experiments
 ├── notebooks/           # training notebook
 ├── scripts/             # rebuilds the comparison numbers
-├── templates/  static/  # web pages
+├── templates/  static/  # web pages, sample images in static/samples/
 └── docs/screenshots/
 ```
 
@@ -321,4 +375,4 @@ Seed 42 is used for the split and training. GPU kernels still cause small differ
 
 ### License
 
-The dataset, and the dataset images shown under `results/`, are CC BY 4.0 by the authors above. A license for the code has not been chosen yet.
+The dataset, and the dataset images shown under `results/` and `static/samples/`, are CC BY 4.0 by the authors above. The samples were resized to 224 x 224 and saved again as JPG. A license for the code has not been chosen yet.
